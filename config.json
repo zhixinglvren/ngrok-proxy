@@ -1,0 +1,19 @@
+{
+  "root": {
+    "learn": "D:\\AIGC\\Nanobot\\WorkSpace\\docs\\NgrokSystem",
+	"docs": "D:\\AIGC\\Nanobot\\WorkSpace\\docs",
+	"agents": "D:\\AIGC\\Nanobot\\WorkSpace\\agents"
+  },
+  "port": 8888,
+  "host": "0.0.0.0",
+  "username": "admin",
+  "password": "admin@123",
+  "server_header": "webserver",
+  "rate_window": 60,
+  "rate_max_fail": 5,
+  "rate_cooldown": 120,
+  "log_retention_days": 30,
+  "use_https": true,
+  "cert_file": "cert.pem",
+  "key_file": "key.pem"
+}
